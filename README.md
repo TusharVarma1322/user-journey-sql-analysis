@@ -19,7 +19,7 @@
 
 ---
 
-## 🎯 Project Overview
+## 🎯 Project Overview:
 
 SQL is often just used to fetch raw data from data storage that is later transferred to other software for preprocessing. But this programming language can do more than select data from a table. Sometimes, aggregating or preprocessing data in SQL directly might be easier or more beneficial — precisely the purpose of this project.
 
