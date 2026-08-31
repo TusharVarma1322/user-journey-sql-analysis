@@ -123,7 +123,7 @@ The **bridge table** linking `front_interactions` and `student_purchases`.
 
 ---
 
-## 🔬 Methodology
+## 🔬 Methodology:
 
 ### Approach Overview
 
