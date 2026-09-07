@@ -89,7 +89,7 @@ The **bridge table** linking `front_interactions` and `student_purchases`.
 
 > **Key detail:** Most visitors have never created an account. A single user can have multiple visitor IDs (different devices/browsers).
 
-### Data Relationships
+### Data Relationships:
 
 ```
 ┌──────────────────────┐
