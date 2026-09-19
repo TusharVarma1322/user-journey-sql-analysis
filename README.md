@@ -182,7 +182,7 @@ The **bridge table** linking `front_interactions` and `student_purchases`.
 
 ---
 
-## 💻 SQL Solution Approach
+## 💻 SQL Solution Approach:
 
 The solution uses a `WITH` clause (Common Table Expressions / CTEs) to break the complex query into smaller, easier-to-understand subqueries. CTEs make the code more readable, easier to debug, and allow inspecting each step individually to see how the result evolves with each subsequent subquery.
 
