@@ -568,7 +568,7 @@ ORDER BY user_id, session_id;
 
 ---
 
-## 📈 Results
+## 📈 Results:
 
 ### Sample Output
 
