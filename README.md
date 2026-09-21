@@ -136,7 +136,7 @@ The **bridge table** linking `front_interactions` and `student_purchases`.
 └─────────────────┘     └─────────────────┘     └─────────────────┘     └─────────────────┘     └─────────────────┘
 ```
 
-### Tasks Summary
+### Tasks Summary:
 
 | # | Task | Description |
 |---|------|-------------|
