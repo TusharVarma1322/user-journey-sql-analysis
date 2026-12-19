@@ -4,7 +4,7 @@
   <img src="images/example_csv_snapshot.png" alt="Example CSV Snapshot - User Journey Data" width="800">
 </p>
 
-## 📋 Table of Contents:
+## 📋 Table of Contents:-
 - [Project Overview](#-project-overview)
 - [Business Questions](#-business-questions)
 - [Dataset Description](#-dataset-description)
