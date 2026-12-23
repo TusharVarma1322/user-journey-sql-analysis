@@ -46,7 +46,7 @@ This data extraction enables answering the following critical business questions
 
 ---
 
-## 🗄️ Dataset Description:
+## 🗄️ Dataset Description:-
 
 ### Database: `user_journey_data`
 
