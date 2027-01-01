@@ -743,7 +743,7 @@ user-journey-sql-analysis/
 
 ---
 
-## 📚 What I Learned
+## 📚 What I Learned:
 
 1. **Complex CTEs** — Building 5 chained Common Table Expressions for clean, debuggable data transformations
 2. **GROUP_CONCAT()** — Aggregating multiple rows into a single delimited string per group, including managing the default 1,024 character limit
