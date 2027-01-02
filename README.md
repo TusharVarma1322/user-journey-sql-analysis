@@ -662,7 +662,7 @@ Multiple checkout-only sessions indicate users who are interested but need a pus
 
 ---
 
-## 📁 Project Structure
+## 📁 Project Structure:
 
 ```
 user-journey-sql-analysis/
